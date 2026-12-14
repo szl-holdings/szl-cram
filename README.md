@@ -13,6 +13,18 @@ It ships a **bounded, receipt-backed independent reproduction attempt** of
 
 In an active Python 3.11 or newer virtual environment, install from source and run the demo.
 
+## Scope and data boundary
+
+The documented scope is constraint-satisfaction solving, Sudoku first, and a bounded, receipt-backed independent reproduction attempt. Clinical status and input-data policy are UNKNOWN: the excerpt does not state whether the repository is non-clinical, whether patient data or PHI are accepted, or whether operation is synthetic-only.
+
+## What this is NOT
+
+- It is not a successful reproduction of the reported accuracy: learned energy with paper-style search solved 0/150 boards, and learned energy with MFA v2 solved 1/150 on a different 150-board set.
+- It is not evidence of a SZL 1,000× speedup or a certified cross-system speedup; timing, hardware, puzzle distribution, and search are not controlled matches to the original experiment.
+- It is not an independent correctness check: low energy or positive margin does not establish a correct Sudoku solution, and promotion requires an external hard-constraint checker and a trusted source/receipt.
+- It is not a product claim based on benchmark saturation by hand-set ≤3-weight energies; the excerpt identifies that result as a benchmark critique.
+- It is not a matched cold-start rerun: the estimated 2–5 s cold start comes from historical analysis, not a matched rerun on the original hardware.
+
 ```bash
 git clone https://github.com/szl-holdings/szl-cram
 cd szl-cram
